@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/old-page",
+      "destination": "/new-page",
+      "permanent": true
+    },
+    {
+      "source": "/temporary-location",
+      "destination": "/new-location",
+      "permanent": false
+    }
+  ]
+}
